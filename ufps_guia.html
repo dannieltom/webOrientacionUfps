@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tu Camino a la UFPS – Guía para Aspirantes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/> 
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,700;1,300&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root{--rojo:#C8102E;--rojo-oscuro:#8B0A1F;--rojo-claro:#F9E5E8;--dorado:#D4AF37;--crema:#FAF8F3;--gris-claro:#F0EDE6;--gris-med:#888;--texto:#1a1a1a;--blanco:#fff;--radio:16px;--radio-sm:8px;--sombra:0 4px 24px rgba(0,0,0,0.08);}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'DM Sans',sans-serif;background:var(--crema);color:var(--texto);line-height:1.7;}
+  nav{position:sticky;top:0;z-index:100;background:var(--rojo);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 2px 16px rgba(200,16,46,0.25);}
+  .nav-logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;color:var(--blanco);}
+  .nav-logo span{color:var(--dorado);}
+  .nav-links{display:flex;gap:1.5rem;list-style:none;}
+  .nav-links a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.83rem;font-weight:500;transition:color .2s;}
+  .nav-links a:hover{color:var(--dorado);}
+  .hero{background:linear-gradient(135deg,var(--rojo-oscuro) 0%,var(--rojo) 60%,#e8193a 100%);color:var(--blanco);padding:5rem 2rem 4rem;text-align:center;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E");}
+  .hero-badge{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);padding:0.4rem 1.2rem;border-radius:40px;font-size:0.8rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:1.5rem;}
+  .hero h1{font-family:'Fraunces',serif;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:700;line-height:1.15;margin-bottom:1rem;}
+  .hero h1 em{font-style:italic;color:var(--dorado);}
+  .hero p{font-size:1.05rem;max-width:600px;margin:0 auto 2rem;opacity:.9;}
+  .hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+  .btn{display:inline-block;padding:0.75rem 2rem;border-radius:50px;font-weight:600;font-size:0.95rem;text-decoration:none;transition:all .2s;cursor:pointer;border:none;font-family:inherit;}
+  .btn-primary{background:var(--blanco);color:var(--rojo);}
+  .btn-primary:hover{background:var(--dorado);color:var(--blanco);}
+  .btn-outline{background:transparent;color:var(--blanco);border:2px solid rgba(255,255,255,0.6);}
+  .btn-outline:hover{background:rgba(255,255,255,0.15);}
+  .stats-bar{background:var(--blanco);border-bottom:1px solid #eee;padding:1.5rem 2rem;display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;}
+  .stat-item{text-align:center;}
+  .stat-num{font-family:'Fraunces',serif;font-size:1.8rem;font-weight:700;color:var(--rojo);}
+  .stat-label{font-size:0.75rem;color:var(--gris-med);text-transform:uppercase;letter-spacing:.5px;}
+  section{padding:4rem 2rem;}
+  .container{max-width:900px;margin:0 auto;}
+  .section-label{display:inline-block;background:var(--rojo-claro);color:var(--rojo);font-size:0.73rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:0.3rem 1rem;border-radius:40px;margin-bottom:1rem;}
+  .section-title{font-family:'Fraunces',serif;font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;margin-bottom:0.5rem;line-height:1.2;}
+  .section-sub{color:var(--gris-med);font-size:0.95rem;margin-bottom:2.5rem;max-width:600px;}
+  .grid{display:grid;gap:1.25rem;}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
+  .card{background:var(--blanco);border-radius:var(--radio);padding:1.5rem;box-shadow:var(--sombra);border:1px solid rgba(0,0,0,0.05);transition:transform .2s,box-shadow .2s;}
+  .card:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,0.12);}
+  .card-icon{width:44px;height:44px;border-radius:12px;background:var(--rojo-claro);display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1rem;}
+  .card h3{font-size:1rem;font-weight:600;margin-bottom:0.4rem;}
+  .card p{font-size:0.87rem;color:var(--gris-med);line-height:1.6;}
+  .steps{display:flex;flex-direction:column;gap:0;}
+  .step{display:flex;gap:1.5rem;position:relative;padding-bottom:2rem;}
+  .step:last-child{padding-bottom:0;}
+  .step:not(:last-child)::after{content:'';position:absolute;left:22px;top:48px;bottom:0;width:2px;background:linear-gradient(to bottom,var(--rojo),var(--rojo-claro));}
+  .step-num{flex-shrink:0;width:46px;height:46px;border-radius:50%;background:var(--rojo);color:var(--blanco);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;box-shadow:0 0 0 5px var(--rojo-claro);}
+  .step-content{padding-top:0.5rem;}
+  .step-content h4{font-size:1rem;font-weight:600;margin-bottom:0.3rem;}
+  .step-content p{font-size:0.87rem;color:var(--gris-med);}
+  .step-content a{color:var(--rojo);font-weight:600;}
+  .facultad{margin-bottom:1rem;}
+  .facultad-header{display:flex;align-items:center;gap:0.75rem;background:var(--rojo);color:var(--blanco);padding:0.85rem 1.25rem;border-radius:var(--radio-sm) var(--radio-sm) 0 0;cursor:pointer;user-select:none;}
+  .facultad-header h3{font-size:0.95rem;font-weight:600;}
+  .facultad-header span{margin-left:auto;font-size:0.8rem;opacity:.75;}
+  .facultad-body{background:var(--blanco);border:1px solid #eee;border-top:none;border-radius:0 0 var(--radio-sm) var(--radio-sm);padding:1rem 1.25rem;display:none;}
+  .facultad-body.open{display:block;}
+  .facultad-body ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.4rem;}
+  .facultad-body li{font-size:0.87rem;padding:0.3rem 0;border-bottom:1px solid var(--gris-claro);display:flex;align-items:center;gap:0.5rem;}
+  .facultad-body li::before{content:'→';color:var(--rojo);font-weight:700;font-size:0.8rem;}
+  .notas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .nota-card{background:var(--blanco);border-radius:var(--radio);padding:1.25rem;text-align:center;border-top:4px solid var(--rojo);box-shadow:var(--sombra);}
+  .nota-pct{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--rojo);}
+  .nota-nombre{font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:0.3rem;}
+  .nota-desc{font-size:0.77rem;color:var(--gris-med);}
+  .fin-card{background:var(--blanco);border-radius:var(--radio);padding:1.75rem;border-left:5px solid var(--rojo);box-shadow:var(--sombra);margin-bottom:1rem;}
+  .fin-card h3{font-size:1rem;font-weight:600;margin-bottom:0.4rem;}
+  .fin-card p{font-size:0.87rem;color:var(--gris-med);}
+  .badge{display:inline-block;padding:0.2rem 0.65rem;border-radius:40px;font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-left:0.5rem;}
+  .badge-green{background:#e8f5e9;color:#2e7d32;}
+  .badge-blue{background:#e3f2fd;color:#1565c0;}
+  .badge-gold{background:#fff8e1;color:#b45309;}
+  #test-section{background:var(--rojo-oscuro);}
+  #test-section .section-label{background:rgba(255,255,255,0.15);color:var(--blanco);}
+  #test-section .section-title{color:var(--blanco);}
+  #test-section .section-sub{color:rgba(255,255,255,0.7);}
+  .test-box{background:var(--blanco);border-radius:var(--radio);padding:2rem;max-width:680px;margin:0 auto;}
+  .progress-bar-bg{background:var(--gris-claro);border-radius:10px;height:6px;margin-bottom:2rem;}
+  .progress-bar-fill{height:6px;background:var(--rojo);border-radius:10px;transition:width .4s;}
+  .test-q{font-size:1.05rem;font-weight:600;margin-bottom:1.25rem;line-height:1.4;}
+  .test-opts{display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.5rem;}
+  .test-opt{background:var(--gris-claro);border:2px solid transparent;border-radius:var(--radio-sm);padding:0.85rem 1rem;cursor:pointer;font-size:0.9rem;transition:all .2s;text-align:left;font-family:inherit;color:var(--texto);}
+  .test-opt:hover{border-color:var(--rojo);background:var(--rojo-claro);}
+  .test-opt.selected{border-color:var(--rojo);background:var(--rojo-claro);font-weight:600;}
+  .test-nav{display:flex;gap:1rem;justify-content:space-between;align-items:center;}
+  .btn-test{padding:0.65rem 1.75rem;border-radius:40px;font-weight:600;font-size:0.9rem;cursor:pointer;border:none;font-family:inherit;transition:all .2s;}
+  .btn-back{background:var(--gris-claro);color:var(--texto);}
+  .btn-next{background:var(--rojo);color:var(--blanco);}
+  .btn-next:hover{background:var(--rojo-oscuro);}
+  .test-result{text-align:center;display:none;}
+  .result-emoji{font-size:3rem;margin-bottom:1rem;}
+  .result-carrera{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;color:var(--rojo);margin-bottom:0.5rem;}
+  .result-desc{font-size:0.9rem;color:var(--gris-med);margin-bottom:1.5rem;}
+  .result-mas{background:var(--rojo-claro);border-radius:var(--radio-sm);padding:1rem;text-align:left;font-size:0.85rem;margin-bottom:1.5rem;}
+  .result-mas h4{font-weight:600;margin-bottom:0.4rem;color:var(--rojo);}
+  .highlight-box{background:var(--rojo-claro);border:1px solid rgba(200,16,46,0.2);border-radius:var(--radio);padding:1.5rem;margin-top:1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;}
+  .highlight-box .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:700;color:var(--rojo);}
+  .highlight-box h3{font-size:1rem;font-weight:600;margin-bottom:0.3rem;}
+  .highlight-box p{font-size:0.87rem;color:var(--gris-med);}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+  .contact-card{background:var(--blanco);border-radius:var(--radio);padding:1.25rem;text-align:center;box-shadow:var(--sombra);}
+  .contact-card .ico{font-size:1.8rem;margin-bottom:0.5rem;}
+  .contact-card h4{font-size:0.9rem;font-weight:600;margin-bottom:0.25rem;}
+  .contact-card p{font-size:0.82rem;color:var(--gris-med);}
+  .contact-card a{color:var(--rojo);font-weight:600;text-decoration:none;}
+  footer{background:var(--rojo-oscuro);color:rgba(255,255,255,0.7);text-align:center;padding:2rem;font-size:0.82rem;}
+  footer strong{color:var(--blanco);}
+  @media(max-width:600px){.notas-grid{grid-template-columns:repeat(2,1fr);}.nav-links{display:none;}.stats-bar{gap:1.5rem;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Tu Camino a la <span>UFPS</span></div>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#como-ingresar">Cómo ingresar</a></li>
+    <li><a href="#carreras">Carreras</a></li>
+    <li><a href="#notas">Notas</a></li>
+    <li><a href="#financiacion">Financiación</a></li>
+    <li><a href="#test-section">Test vocacional</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="inicio">
+  <div class="hero-badge">🎓 Guía para aspirantes · UFPS Cúcuta</div>
+  <h1>Tu futuro empieza<br/><em>aquí, en la UFPS</em></h1>
+  <p>Todo lo que necesitas saber para ingresar a la Universidad Francisco de Paula Santander, la universidad pública más importante de Norte de Santander, fundada en 1962.</p>
+  <div class="hero-btns">
+    <a href="#como-ingresar" class="btn btn-primary">¿Cómo ingreso?</a>
+    <a href="#test-section" class="btn btn-outline">Test vocacional →</a>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num">+12.500</div>
+    <div class="stat-label">Estudiantes activos</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">+51</div>
+    <div class="stat-label">Programas Académicos</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">1962</div>
+    <div class="stat-label">Año de fundación</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">~$50K</div>
+    <div class="stat-label">Semestre con matrícula cero</div>
+  </div>
+</div>
+
+<!-- REQUISITOS -->
+<section id="como-ingresar">
+  <div class="container">
+    <div class="section-label">📋 Requisitos</div>
+    <h2 class="section-title">¿Qué necesitas para ingresar?</h2>
+    <p class="section-sub">Antes de iniciar el proceso de inscripción, asegúrate de tener estos documentos listos.</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="card-icon">📄</div>
+        <h3>Resultados ICFES (Saber 11)</h3>
+        <p>Indispensable para programas presenciales jornada diurna. Deben tener vigencia máxima de 5 años a la fecha de inscripción.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🪪</div>
+        <h3>Documento de identidad</h3>
+        <p>Cédula de ciudadanía o tarjeta de identidad vigente. Debe coincidir exactamente con los datos registrados en el ICFES.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎓</div>
+        <h3>Diploma o acta de grado de bachiller</h3>
+        <p>Certificado que confirma que aprobaste los 11 grados de bachillerato. Si estás en grado 11, puedes inscribirte condicionalmente.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💳</div>
+        <h3>PIN de inscripción</h3>
+        <p>Se adquiere en los bancos autorizados durante la temporada de venta de pines que anuncia la universidad cada semestre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA DE INSCRIPCION -->
+<section style="background:var(--gris-claro);">
+  <div class="container">
+    <div class="section-label">🗺️ Ruta paso a paso</div>
+    <h2 class="section-title">¿Cómo me inscribo?</h2>
+    <p class="section-sub">Sigue estos pasos en orden. ¡No te saltes ninguno!</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Espera la apertura del proceso (venta de pines)</h4>
+          <p>La UFPS anuncia las fechas de apertura en su página oficial y redes sociales. Generalmente hay dos procesos al año: primer y segundo semestre. Sigue <a href="https://ww2.ufps.edu.co" target="_blank">ww2.ufps.edu.co</a> y las redes de la universidad para estar atento.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Compra el PIN de inscripción</h4>
+          <p>En los bancos autorizados indicados por la UFPS (generalmente Davivienda, Bancolombia u otros). El costo es aproximadamente $50.000 COP. Este PIN te da acceso al portal de inscripciones.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Regístrate en el portal de inscripciones</h4>
+          <p>Ingresa a <a href="https://inscripciones.ufps.edu.co" target="_blank">inscripciones.ufps.edu.co</a>, crea tu cuenta con tu número de documento y registra el PIN que compraste.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>Completa el formulario de inscripción</h4>
+          <p>Ingresa tus datos personales, académicos y los resultados de tu ICFES. Selecciona el programa al que deseas ingresar (primera o segunda opción).</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h4>Espera los resultados de admisión</h4>
+          <p>La UFPS publica los resultados en su portal oficial. Si eres admitido, recibirás indicaciones para continuar con el proceso de matrícula.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-content">
+          <h4>Realiza tu matrícula</h4>
+          <p>Si eres de estrato 1, 2 o 3 y aplicas a matrícula cero, tu semestre puede costarte aproximadamente <strong>$50.000 COP</strong> en gastos administrativos. ¡Formaliza tu matrícula y bienvenido a la UFPS!</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem;">
+      <div class="section-label">🚪 Formas de ingreso</div>
+      <h3 style="font-family:'Fraunces',serif;font-size:1.4rem;margin-bottom:1rem;">¿Por cuál modalidad puedo entrar?</h3>
+      <div class="grid grid-3">
+        <div class="card" style="border-top:4px solid var(--rojo);">
+          <div class="card-icon">🏆</div>
+          <h3>Primera opción</h3>
+          <p>El programa que es tu primera elección. Las admisiones se hacen por puntaje ICFES y cupos disponibles.</p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--dorado);">
+          <div class="card-icon">🥈</div>
+          <h3>Segunda opción</h3>
+          <p>Si no quedas en primera opción, puedes ingresar a un segundo programa de tu elección si hay cupos y tu puntaje lo permite.</p>
+        </div>
+        <div class="card" style="border-top:4px solid #5C6BC0;">
+          <div class="card-icon">📚</div>
+          <h3>Preuniversitario</h3>
+          <p>La UFPS tiene cursos preuniversitarios que te preparan para las pruebas y te dan acceso preferencial. ¡Mejora tu puntaje antes de inscribirte!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARRERAS -->
+<section id="carreras">
+  <div class="container">
+    <div class="section-label">🎓 Oferta académica</div>
+    <h2 class="section-title">Carreras disponibles en la UFPS</h2>
+    <p class="section-sub">Organizada por facultades. Haz clic en cada una para ver sus programas.</p>
+
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>⚙️</span><h3>Facultad de Ingeniería</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Ingeniería Civil</li><li>Ingeniería de Sistemas</li><li>Ingeniería Agronómica</li>
+          <li>Ingeniería Industrial</li><li>Ingeniería Mecánica</li><li>Ingeniería Ambiental</li>
+          <li>Ingeniería Biotecnológica</li><li>Ingeniería de Minas</li><li>Ingeniería Electrónica</li>
+          <li>Ingeniería Agroindustrial</li><li>Ingeniería Electromecánica</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>📊</span><h3>Facultad de Ciencias Empresariales</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Administración de Empresas</li><li>Contaduría Pública</li>
+          <li>Comercio Internacional</li><li>Administración Financiera</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>🌿</span><h3>Facultad de Ciencias Agrarias y del Ambiente</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Ingeniería Agronómica</li><li>Zootecnia</li><li>Ingeniería Agroindustrial</li>
+          <li>Ingeniería Ambiental</li><li>Ingeniería Biotecnológica</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>🏥</span><h3>Facultad de Ciencias de la Salud</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Enfermería</li><li>Seguridad y Salud en el trabajo</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>🔬</span><h3>Facultad de Ciencias Básicas</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Química Industrial</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facultad">
+      <div class="facultad-header" onclick="toggleFacultad(this)">
+        <span>🎨</span><h3>Facultad de Educación, Artes y Humanidades</h3><span>▼ Ver programas</span>
+      </div>
+      <div class="facultad-body">
+        <ul>
+          <li>Comunicación Social</li><li>Trabajo Social</li><li>Derecho</li><li>Arquitectura</li>
+          <li>Licenciatura en Matemáticas</li><li>Licenciatura en Ciencias Naturales y Eduación Ambiental</li>
+          <li>Licenciatura en Educación Infantil</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SISTEMA DE NOTAS -->
+<section id="notas" style="background:var(--gris-claro);">
+  <div class="container">
+    <div class="section-label">📝 Vida universitaria</div>
+    <h2 class="section-title">¿Cómo funciona el sistema de notas?</h2>
+    <p class="section-sub">Cada materia tiene 4 notas que suman el 100% de tu calificación final.</p>
+    <div class="notas-grid">
+      <div class="nota-card">
+        <div class="nota-nombre">1er Previo</div>
+        <div class="nota-pct">23.33%</div>
+        <div class="nota-desc">Primer examen parcial de la materia.</div>
+      </div>
+      <div class="nota-card">
+        <div class="nota-nombre">2do Previo</div>
+        <div class="nota-pct">23.33%</div>
+        <div class="nota-desc">Segundo examen parcial.</div>
+      </div>
+      <div class="nota-card">
+        <div class="nota-nombre">3ra Nota</div>
+        <div class="nota-pct">23.33%</div>
+        <div class="nota-desc">Trabajos, quices, talleres y participación.</div>
+      </div>
+      <div class="nota-card">
+        <div class="nota-nombre">Examen Final</div>
+        <div class="nota-pct">30%</div>
+        <div class="nota-desc">Examen al final del semestre.</div>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <div>
+        <div class="big">3.0</div>
+        <div style="font-size:0.82rem;color:var(--gris-med);">Nota mínima para aprobar</div>
+      </div>
+      <div style="flex:1;min-width:200px;">
+        <h3>¡Ten esto en cuenta!</h3>
+        <p>La nota mínima aprobatoria es 3.0 sobre 5.0. Si repruebas una materia, puedes habilitarla o repetirla el siguiente semestre. Organiza tu tiempo desde el inicio y pide ayuda en los primeros previos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINANCIACION -->
+<section id="financiacion">
+  <div class="container">
+    <div class="section-label">💰 Financiación</div>
+    <h2 class="section-title">¿Cómo pago mi semestre?</h2>
+    <p class="section-sub">En la UFPS, estudiar es posible para todos. Conoce todas las opciones de ayuda económica disponibles.</p>
+
+    <div class="fin-card">
+      <h3>🟢 Matrícula Cero (Gratuidad) <span class="badge badge-green">¡La más usada!</span></h3>
+      <p>Si eres de estrato socioeconómico 1, 2 o 3, el Gobierno Nacional cubre el valor de tu matrícula. Solo pagas derechos administrativos, aproximadamente <strong>$50.000 COP por semestre</strong>. ¡Es casi gratis! Se aplica automáticamente si cumples las condiciones socioeconómicas.</p>
+    </div>
+    <div class="fin-card">
+      <h3>🔵 Crédito ICETEX <span class="badge badge-blue">Solicitud online</span></h3>
+      <p>El Instituto Colombiano de Crédito Educativo ofrece créditos con tasa IPC+0% mientras estudias. Puedes financiar hasta el 100% de tu matrícula y empezar a pagar 6 meses después de graduarte. Hay modalidades de corto, mediano y largo plazo. Trámite gratuito y sin intermediarios en <strong>www.icetex.gov.co</strong>.</p>
+    </div>
+    <div class="fin-card">
+      <h3>🟡 Beca Generación E (Excelencia) <span class="badge badge-gold">Mérito académico</span></h3>
+      <p>Para estudiantes con alto rendimiento en el ICFES. Cubre el 100% de la matrícula para quienes estén en los mejores puntajes de su municipio. Se tramita a través de las alcaldías o directamente con el Ministerio de Educación.</p>
+    </div>
+    <div class="fin-card">
+      <h3>💜 Bienestar Universitario – UFPS</h3>
+      <p>La universidad tiene programas propios de apoyo económico, descuentos por rendimiento académico, monitorias remuneradas y apoyos de sostenimiento. Infórmate en la División de Bienestar Universitario una vez que ingreses.</p>
+    </div>
+    <div class="fin-card">
+      <h3>🤝 Becas de alcaldías y gobernación</h3>
+      <p>La Gobernación de Norte de Santander y la Alcaldía de Cúcuta tienen convocatorias periódicas de becas y créditos condonables. Consulta la secretaría de educación de tu municipio para conocer los plazos y requisitos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEST VOCACIONAL -->
+<section id="test-section">
+  <div class="container">
+    <div class="section-label">🧭 Orientación vocacional</div>
+    <h2 class="section-title">Test vocacional rápido</h2>
+    <p class="section-sub">Responde 6 preguntas y descubre qué carrera de la UFPS podría ser para ti.</p>
+    <div class="test-box" id="test-container">
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress" style="width:0%;"></div>
+      </div>
+      <div id="test-questions">
+        <p class="test-q" id="q-text"></p>
+        <div class="test-opts" id="q-opts"></div>
+        <div class="test-nav">
+          <button class="btn-test btn-back" id="btn-back" onclick="prevQ()" style="display:none;">← Anterior</button>
+          <span style="font-size:0.82rem;color:var(--gris-med);" id="q-counter"></span>
+          <button class="btn-test btn-next" id="btn-next" onclick="nextQ()">Siguiente →</button>
+        </div>
+      </div>
+      <div class="test-result" id="test-result">
+        <div class="result-emoji" id="r-emoji"></div>
+        <div class="result-carrera" id="r-carrera"></div>
+        <div class="result-desc" id="r-desc"></div>
+        <div class="result-mas" id="r-mas"></div>
+        <button class="btn btn-primary" style="background:var(--rojo);color:#fff;" onclick="resetTest()">🔄 Hacer el test de nuevo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <div class="section-label">📞 Contacto</div>
+    <h2 class="section-title">¿Tienes más dudas?</h2>
+    <p class="section-sub">Comunícate directamente con la UFPS por estos medios oficiales.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="ico">🌐</div><h4>Página oficial</h4>
+        <p><a href="https://ww2.ufps.edu.co" target="_blank">ww2.ufps.edu.co</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ico">📲</div><h4>Portal inscripciones</h4>
+        <p><a href="https://inscripciones.ufps.edu.co" target="_blank">inscripciones.ufps.edu.co</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ico">📞</div><h4>Teléfono</h4>
+        <p>(607) 5748805</p>
+      </div>
+      <div class="contact-card">
+        <div class="ico">📧</div><h4>Correo institucional</h4>
+        <p><a href="mailto:ugad@ufps.edu.co">ugad@ufps.edu.co</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ico">📍</div><h4>Dirección</h4>
+        <p>Av. Gran Colombia No. 12E-96, Barrio Colsag, Cúcuta</p>
+      </div>
+      <div class="contact-card">
+        <div class="ico">🎓</div><h4>Admisiones y Registro</h4>
+        <p>División de Admisiones dentro del campus principal</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Página creada como proyecto social de orientación educativa - Estudiante : Juan Daniel Torres - Programa : Ing de Sistemas🎓 · <strong>¡Tú puedes lograrlo!</strong></p>
+  <p style="margin-top:0.5rem;opacity:.6;">Basada en datos oficiales de la UFPS. Confirma siempre fechas y requisitos en el sitio oficial de la universidad.</p>
+</footer>
+
+<script>
+function toggleFacultad(header){
+  const body=header.nextElementSibling;
+  const span=header.querySelector('span:last-child');
+  if(body.classList.contains('open')){body.classList.remove('open');span.textContent='▼ Ver programas';}
+  else{
+    document.querySelectorAll('.facultad-body.open').forEach(b=>{b.classList.remove('open');b.previousElementSibling.querySelector('span:last-child').textContent='▼ Ver programas';});
+    body.classList.add('open');span.textContent='▲ Ocultar';
+  }
+}
+
+const preguntas=[
+  {q:"¿Qué actividad disfrutas más en tu tiempo libre?",opts:[
+    {txt:"Construir cosas o arreglar aparatos",area:"ingenieria"},
+    {txt:"Cuidar animales o plantas",area:"agrarias"},
+    {txt:"Ayudar a las personas cuando están enfermas",area:"salud"},
+    {txt:"Hacer cuentas, analizar negocios o vender",area:"empresariales"},
+    {txt:"Dibujar, diseñar o crear contenido",area:"artes"},
+    {txt:"Leer, investigar o hacer experimentos",area:"ciencias"}
+  ]},
+  {q:"¿Cuál de estas materias del colegio te gustaba más?",opts:[
+    {txt:"Matemáticas y Física",area:"ingenieria"},
+    {txt:"Química y Biología",area:"ciencias"},
+    {txt:"Ciencias Sociales y Ética",area:"artes"},
+    {txt:"Economía o Emprendimiento",area:"empresariales"},
+    {txt:"Educación Física o Ciencias Naturales",area:"salud"},
+    {txt:"Artes y Literatura",area:"artes"}
+  ]},
+  {q:"Imagina tu trabajo ideal, ¿cómo sería?",opts:[
+    {txt:"Diseñar puentes, edificios o sistemas tecnológicos",area:"ingenieria"},
+    {txt:"Trabajar en un hospital o clínica ayudando a pacientes",area:"salud"},
+    {txt:"Tener mi propia empresa o dirigir un equipo de personas",area:"empresariales"},
+    {txt:"Investigar en un laboratorio o hacer ciencia",area:"ciencias"},
+    {txt:"Trabajar en el campo, con animales o el medio ambiente",area:"agrarias"},
+    {txt:"Crear contenido, diseñar espacios o defender personas",area:"artes"}
+  ]},
+  {q:"¿Cuál de estos problemas te gustaría ayudar a resolver?",opts:[
+    {txt:"Mejorar la infraestructura vial y tecnológica de Cúcuta",area:"ingenieria"},
+    {txt:"Reducir el hambre y mejorar la agricultura regional",area:"agrarias"},
+    {txt:"Mejorar la salud de las comunidades más vulnerables",area:"salud"},
+    {txt:"Crear empleos y dinamizar la economía local",area:"empresariales"},
+    {txt:"Proteger el medio ambiente y la biodiversidad",area:"ciencias"},
+    {txt:"Defender derechos o llevar información verídica a la gente",area:"artes"}
+  ]},
+  {q:"¿Cómo describes mejor tu personalidad?",opts:[
+    {txt:"Analítico, resuelvo problemas paso a paso",area:"ingenieria"},
+    {txt:"Empático, me preocupo genuinamente por los demás",area:"salud"},
+    {txt:"Creativo, me expreso con facilidad",area:"artes"},
+    {txt:"Organizado, me gusta planear y administrar recursos",area:"empresariales"},
+    {txt:"Curioso, me encanta entender cómo funciona todo",area:"ciencias"},
+    {txt:"Práctico, disfruto el trabajo manual y al aire libre",area:"agrarias"}
+  ]},
+  {q:"¿Qué impacto quieres tener en tu comunidad y en Colombia?",opts:[
+    {txt:"Construir la infraestructura que necesita la región",area:"ingenieria"},
+    {txt:"Mejorar la alimentación y el campo colombiano",area:"agrarias"},
+    {txt:"Salvar vidas y mejorar la salud pública",area:"salud"},
+    {txt:"Generar empleo y dinamizar la economía",area:"empresariales"},
+    {txt:"Avanzar el conocimiento científico y tecnológico",area:"ciencias"},
+    {txt:"Informar, educar o hacer justicia social",area:"artes"}
+  ]}
+];
+
+const resultados={
+  ingenieria:{emoji:"⚙️",carrera:"Ingeniería (Civil, Sistemas, Industrial, Mecánica…)",desc:"Eres una persona analítica y resolutiva. Disfrutas construir, diseñar y solucionar problemas técnicos. Las ingenierías de la UFPS son tu camino ideal.",mas:'<h4>¿Qué harás como profesional?</h4><p>Diseñar infraestructura, desarrollar software, optimizar procesos productivos o trabajar en energía, minería y medio ambiente. Alta demanda laboral en Norte de Santander y en toda Colombia.</p>'},
+  salud:{emoji:"🏥",carrera:"Ciencias de la Salud (Enfermería, Seguridad y Salud en el trabajo…)",desc:"Tienes vocación de servicio y te importa profundamente el bienestar de las personas. El sector salud necesita profesionales comprometidos como tú.",mas:'<h4>¿Qué harás como profesional?</h4><p>Atender pacientes, diagnosticar enfermedades, rehabilitar personas o diseñar programas de salud pública. La UFPS tiene laboratorios y clínicas universitarias para tus prácticas.</p>'},
+  empresariales:{emoji:"📊",carrera:"Ciencias Empresariales (Administración, Contaduría, Comercio Internacional…)",desc:"Eres un líder nato con visión de negocios. Te gusta organizar, planear y trabajar con personas y recursos para lograr resultados.",mas:'<h4>¿Qué harás como profesional?</h4><p>Dirigir empresas, auditar cuentas, importar y exportar productos o crear tu propio negocio. La frontera con Venezuela hace del Comercio Internacional una carrera muy valiosa en Cúcuta.</p>'},
+  ciencias:{emoji:"🔬",carrera:"Ciencias Básicas (Quimica Industrial)",desc:"Tu mente científica y curiosidad innata te llevan a querer entender el mundo a fondo. La investigación y la academia son tu vocación.",mas:'<h4>¿Qué harás como profesional?</h4><p>Investigar, enseñar a nivel universitario, trabajar en laboratorios industriales o continuar con maestrías y doctorados. Son la base sólida para muchas otras carreras.</p>'},
+  agrarias:{emoji:"🌿",carrera:"Ciencias Agrarias (Ingeniería Agroindustrial,Ambiental,Biotecnológica,Zootecnia...)",desc:"Amas la naturaleza, los animales y el campo. Norte de Santander tiene un sector agropecuario enorme que necesita profesionales bien preparados.",mas:'<h4>¿Qué harás como profesional?</h4><p>Mejorar cultivos, atender animales, gestionar haciendas o trabajar en biodiversidad y conservación ambiental. Hay oportunidades en el campo colombiano y en proyectos de cooperación internacional.</p>'},
+  artes:{emoji:"🎨",carrera:"Educación, Artes y Humanidades (Derecho, Comunicación Social, Arquitectura…)",desc:"Eres creativo, expresivo y te apasionan las personas, la cultura y la justicia. Tu talento comunicativo o jurídico puede transformar muchas vidas.",mas:'<h4>¿Qué harás como profesional?</h4><p>Defender a personas en juicios, informar a la comunidad, diseñar edificios, enseñar en colegios o crear proyectos artísticos y culturales. Profesiones con alto impacto social en la región.</p>'}
+};
+
+let currentQ=0;
+let scores={ingenieria:0,salud:0,empresariales:0,ciencias:0,agrarias:0,artes:0};
+let selectedOpt=null;
+
+function renderQ(){
+  const p=preguntas[currentQ];
+  document.getElementById('q-text').textContent=p.q;
+  document.getElementById('q-counter').textContent='Pregunta '+(currentQ+1)+' de '+preguntas.length;
+  document.getElementById('progress').style.width=((currentQ/preguntas.length)*100)+'%';
+  document.getElementById('btn-back').style.display=currentQ>0?'inline-block':'none';
+  document.getElementById('btn-next').textContent=currentQ===preguntas.length-1?'Ver mi resultado →':'Siguiente →';
+  const optsDiv=document.getElementById('q-opts');
+  optsDiv.innerHTML='';
+  p.opts.forEach(o=>{
+    const btn=document.createElement('button');
+    btn.className='test-opt';btn.textContent=o.txt;btn.dataset.area=o.area;
+    btn.onclick=()=>{document.querySelectorAll('.test-opt').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');selectedOpt=o.area;};
+    optsDiv.appendChild(btn);
+  });
+  selectedOpt=null;
+}
+
+function nextQ(){
+  if(!selectedOpt){alert('Por favor selecciona una opción antes de continuar.');return;}
+  scores[selectedOpt]++;
+  if(currentQ<preguntas.length-1){currentQ++;renderQ();}
+  else{showResult();}
+}
+
+function prevQ(){if(currentQ>0){currentQ--;renderQ();}}
+
+function showResult(){
+  const top=Object.entries(scores).sort((a,b)=>b[1]-a[1])[0][0];
+  const r=resultados[top];
+  document.getElementById('test-questions').style.display='none';
+  const res=document.getElementById('test-result');res.style.display='block';
+  document.getElementById('r-emoji').textContent=r.emoji;
+  document.getElementById('r-carrera').textContent=r.carrera;
+  document.getElementById('r-desc').textContent=r.desc;
+  document.getElementById('r-mas').innerHTML=r.mas;
+  document.getElementById('progress').style.width='100%';
+}
+
+function resetTest(){
+  currentQ=0;
+  scores={ingenieria:0,salud:0,empresariales:0,ciencias:0,agrarias:0,artes:0};
+  selectedOpt=null;
+  document.getElementById('test-questions').style.display='block';
+  document.getElementById('test-result').style.display='none';
+  renderQ();
+}
+
+renderQ();
+</script>
+</body>
+</html>
